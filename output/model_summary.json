@@ -1,0 +1,52 @@
+{
+  "accuracy": 0.7041666666666667,
+  "cv_accuracy_mean": 0.625,
+  "cv_accuracy_std": 0.16677080080157916,
+  "n_features": 12,
+  "n_classes": 2,
+  "feature_importance_top_10": [
+    {
+      "feature": "c_reactive_protein",
+      "importance": 0.10647685630616938
+    },
+    {
+      "feature": "fasting_glucose",
+      "importance": 0.10587236852699836
+    },
+    {
+      "feature": "patient_id",
+      "importance": 0.10414500294743488
+    },
+    {
+      "feature": "triglycerides",
+      "importance": 0.10004412710814081
+    },
+    {
+      "feature": "hdl_cholesterol",
+      "importance": 0.09979361103277976
+    },
+    {
+      "feature": "ldl_cholesterol",
+      "importance": 0.09945951990046246
+    },
+    {
+      "feature": "troponin_level",
+      "importance": 0.09489663069552914
+    },
+    {
+      "feature": "wbc_count",
+      "importance": 0.09308878511241657
+    },
+    {
+      "feature": "platelet_count",
+      "importance": 0.0909576607622133
+    },
+    {
+      "feature": "creatinine",
+      "importance": 0.08759673604513807
+    }
+  ],
+  "additional_metrics": {
+    "roc_auc": 0.562857142857143
+  }
+}
